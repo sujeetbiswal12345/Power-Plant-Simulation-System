@@ -1,0 +1,15 @@
+# Boiler Safety Thresholds
+boiler.max_temp=540.0
+boiler.max_pressure=175.0
+
+# Turbine Safety Thresholds
+turbine.min_rpm=2950
+turbine.max_rpm=3050
+turbine.min_power=460.0
+
+# CHP Safety Thresholds
+chp.min_coal_feed=85.0
+
+# Water Treatment Safety Thresholds
+watertreatment.min_flow=850.0
+watertreatment.max_temp=33.0

@@ -1,0 +1,884 @@
+[2025/09/03 12:15:47] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2931 | Power Output: 470.0 MW
+[2025/09/03 12:15:56] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 506.0 °C | Pressure: 176.5 bar
+[2025/09/03 12:15:59] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2905 | Power Output: 477.5 MW
+[2025/09/03 12:16:05] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.6 °C | Pressure: 167.0 bar
+[2025/09/03 12:16:11] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 533.1 °C | Pressure: 178.5 bar
+[2025/09/03 12:16:11] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2924 | Power Output: 484.4 MW
+[2025/09/03 12:16:17] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2920 | Power Output: 451.9 MW
+[2025/09/03 12:16:19] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.3 TPH | Conveyor: ON
+[2025/09/03 12:16:23] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.3 °C | Pressure: 167.9 bar
+[2025/09/03 12:16:27] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.2 TPH | Conveyor: ON
+[2025/09/03 12:16:29] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2916 | Power Output: 474.8 MW
+[2025/09/03 12:16:31] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 106.9 TPH | Conveyor: OFF
+[2025/09/03 12:16:33] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3071 | Power Output: 488.8 MW
+[2025/09/03 12:16:37] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 454.1 °C | Pressure: 178.9 bar
+[2025/09/03 12:16:37] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3026 | Power Output: 458.3 MW
+[2025/09/03 12:16:41] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 115.1 TPH | Conveyor: OFF
+[2025/09/03 12:16:43] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.5 °C | Pressure: 170.8 bar
+[2025/09/03 12:16:45] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.2 TPH | Conveyor: ON
+[2025/09/03 12:16:45] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2905 | Power Output: 453.0 MW
+[2025/09/03 12:16:51] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3098 | Power Output: 460.5 MW
+[2025/09/03 12:16:55] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.6 °C | Pressure: 165.5 bar
+[2025/09/03 12:16:57] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3093 | Power Output: 460.7 MW
+[2025/09/03 12:17:03] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.1 TPH | Conveyor: ON
+[2025/09/03 12:17:03] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3085 | Power Output: 464.3 MW
+[2025/09/03 12:17:15] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 465.9 °C | Pressure: 175.7 bar
+[2025/09/03 12:17:15] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3056 | Power Output: 465.3 MW
+[2025/09/03 12:17:29] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 106.0 TPH | Conveyor: OFF
+[2025/09/03 12:17:33] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3087 | Power Output: 475.3 MW
+[2025/09/03 12:17:39] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.2 °C | Pressure: 154.8 bar
+[2025/09/03 12:17:39] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3091 | Power Output: 483.2 MW
+[2025/09/03 12:17:43] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3068 | Power Output: 482.5 MW
+[2025/09/03 12:17:49] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2903 | Power Output: 454.4 MW
+[2025/09/03 12:18:01] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 97.5 TPH | Conveyor: OFF
+[2025/09/03 12:18:01] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3092 | Power Output: 484.2 MW
+[2025/09/03 12:19:02] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.8 TPH | Conveyor: ON
+[2025/09/03 12:19:02] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 478.8 °C | Pressure: 178.6 bar
+[2025/09/03 12:19:04] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2969 | Power Output: 455.6 MW
+[2025/09/03 12:19:10] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 90.1 TPH | Conveyor: OFF
+[2025/09/03 12:19:16] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 486.4 °C | Pressure: 177.6 bar
+[2025/09/03 12:19:24] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3017 | Power Output: 457.0 MW
+[2025/09/03 12:19:24] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 458.8 °C | Pressure: 176.3 bar
+[2025/09/03 12:19:24] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.2 TPH | Conveyor: ON
+[2025/09/03 12:19:28] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2999 | Power Output: 459.3 MW
+[2025/09/03 12:19:28] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.6 °C | Pressure: 145.3 bar
+[2025/09/03 12:19:32] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2970 | Power Output: 450.3 MW
+[2025/09/03 12:19:34] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 502.4 °C | Pressure: 177.5 bar
+[2025/09/03 12:19:36] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3055 | Power Output: 455.0 MW
+[2025/09/03 12:19:38] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 101.4 TPH | Conveyor: OFF
+[2025/09/03 12:19:40] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3056 | Power Output: 466.3 MW
+[2025/09/03 12:19:46] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.3 TPH | Conveyor: ON
+[2025/09/03 12:19:50] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 453.7 °C | Pressure: 179.3 bar
+[2025/09/03 12:30:53] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3092 | Power Output: 466.9 MW
+[2025/09/03 12:31:01] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2919 | Power Output: 494.8 MW
+[2025/09/03 12:31:05] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.2 °C | Pressure: 141.3 bar
+[2025/09/03 12:31:09] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2918 | Power Output: 478.6 MW
+[2025/09/03 12:31:13] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2990 | Power Output: 452.1 MW
+[2025/09/03 12:31:23] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 524.3 °C | Pressure: 176.6 bar
+[2025/09/03 12:31:25] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2919 | Power Output: 499.7 MW
+[2025/09/03 12:31:27] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 109.6 TPH | Conveyor: OFF
+[2025/09/03 12:31:31] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3083 | Power Output: 495.5 MW
+[2025/09/03 12:31:37] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.8 TPH | Conveyor: ON
+[2025/09/03 12:31:37] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2910 | Power Output: 454.0 MW
+[2025/09/03 12:31:43] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.1 °C | Pressure: 149.3 bar
+[2025/09/03 12:31:43] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.7 TPH | Conveyor: ON
+[2025/09/03 12:31:43] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2939 | Power Output: 488.5 MW
+[2025/09/03 12:31:49] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.2 TPH | Conveyor: ON
+[2025/09/03 12:31:53] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 542.6 °C | Pressure: 164.2 bar
+[2025/09/03 12:31:53] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.6 TPH | Conveyor: ON
+[2025/09/03 12:31:53] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3061 | Power Output: 452.4 MW
+[2025/09/03 12:32:01] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3057 | Power Output: 468.8 MW
+[2025/09/03 12:32:07] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.2 °C | Pressure: 174.7 bar
+[2025/09/03 12:32:09] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2900 | Power Output: 479.7 MW
+[2025/09/03 12:32:11] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 537.6 °C | Pressure: 175.9 bar
+[2025/09/03 12:32:15] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3027 | Power Output: 459.1 MW
+[2025/09/03 12:32:19] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.8 °C | Pressure: 178.0 bar
+[2025/09/03 12:32:23] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 106.1 TPH | Conveyor: OFF
+[2025/09/03 12:32:28] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2958 | Power Output: 451.7 MW
+[2025/09/03 12:32:38] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 101.4 TPH | Conveyor: OFF
+[2025/09/03 12:32:44] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3098 | Power Output: 467.5 MW
+[2025/09/03 12:32:48] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.1 TPH | Conveyor: OFF
+[2025/09/03 12:32:50] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3047 | Power Output: 450.3 MW
+[2025/09/03 12:32:56] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.6 °C | Pressure: 170.2 bar
+[2025/09/03 12:32:58] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 111.3 TPH | Conveyor: OFF
+[2025/09/04 00:34:59] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 487.4 °C | Pressure: 175.7 bar
+[2025/09/04 00:35:01] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3079 | Power Output: 492.7 MW
+[2025/09/04 00:35:07] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2950 | Power Output: 457.9 MW
+[2025/09/04 00:35:09] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 501.8 °C | Pressure: 175.8 bar
+[2025/09/04 00:35:15] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 474.5 °C | Pressure: 177.1 bar
+[2025/09/04 00:35:19] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3088 | Power Output: 455.7 MW
+[2025/09/04 00:35:25] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.6 TPH | Conveyor: OFF
+[2025/09/04 00:35:27] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2903 | Power Output: 496.3 MW
+[2025/09/04 00:35:29] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 472.3 °C | Pressure: 176.1 bar
+[2025/09/04 00:35:33] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2934 | Power Output: 453.6 MW
+[2025/09/04 00:35:35] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.5 TPH | Conveyor: ON
+[2025/09/04 00:35:41] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 104.6 TPH | Conveyor: OFF
+[2025/09/04 00:35:43] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2970 | Power Output: 458.4 MW
+[2025/09/04 00:35:50] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 537.2 °C | Pressure: 175.5 bar
+[2025/09/04 00:35:51] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3083 | Power Output: 476.3 MW
+[2025/09/04 00:35:55] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3081 | Power Output: 451.5 MW
+[2025/09/04 00:35:56] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 491.8 °C | Pressure: 178.8 bar
+[2025/09/04 00:35:59] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2902 | Power Output: 485.0 MW
+[2025/09/04 00:36:00] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.9 °C | Pressure: 158.6 bar
+[2025/09/04 00:36:01] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 90.2 TPH | Conveyor: OFF
+[2025/09/04 00:36:03] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3077 | Power Output: 494.0 MW
+[2025/09/04 00:36:10] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.1 TPH | Conveyor: ON
+[2025/09/04 00:36:10] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3098 | Power Output: 482.2 MW
+[2025/09/04 00:36:10] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 548.4 °C | Pressure: 176.5 bar
+[2025/09/04 00:36:18] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3081 | Power Output: 493.7 MW
+[2025/09/04 00:36:24] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 85.0 TPH | Conveyor: ON
+[2025/09/04 00:36:32] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 92.6 TPH | Conveyor: OFF
+[2025/09/04 00:36:34] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3061 | Power Output: 476.2 MW
+[2025/09/04 00:36:38] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2906 | Power Output: 468.4 MW
+[2025/09/04 00:36:40] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.5 °C | Pressure: 148.1 bar
+[2025/09/04 00:36:44] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.3 TPH | Conveyor: ON
+[2025/09/04 00:36:48] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.7 TPH | Conveyor: OFF
+[2025/09/04 00:36:54] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.8 TPH | Conveyor: ON
+[2025/09/04 00:36:58] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3077 | Power Output: 477.4 MW
+[2025/09/04 00:37:00] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 101.4 TPH | Conveyor: OFF
+[2025/09/04 00:37:02] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 522.7 °C | Pressure: 179.2 bar
+[2025/09/04 00:37:04] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3049 | Power Output: 452.9 MW
+[2025/09/04 00:37:14] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2950 | Power Output: 485.1 MW
+[2025/09/04 00:37:14] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.2 TPH | Conveyor: ON
+[2025/09/04 00:37:14] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.6 °C | Pressure: 156.1 bar
+[2025/09/04 00:37:20] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.6 TPH | Conveyor: ON
+[2025/09/04 00:37:22] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 510.0 °C | Pressure: 178.0 bar
+[2025/09/23 00:12:08] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3096 | Power Output: 494.0 MW
+[2025/09/23 00:12:11] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.5 TPH | Conveyor: ON
+[2025/09/23 00:12:14] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3057 | Power Output: 478.8 MW
+[2025/09/23 00:12:15] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 466.9 °C | Pressure: 179.0 bar
+[2025/09/23 00:12:22] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3090 | Power Output: 484.3 MW
+[2025/09/23 00:12:26] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 526.5 °C | Pressure: 176.6 bar
+[2025/09/23 00:12:28] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2913 | Power Output: 497.0 MW
+[2025/09/23 00:12:40] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2945 | Power Output: 470.4 MW
+[2025/09/23 00:12:50] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 532.8 °C | Pressure: 175.6 bar
+[2025/09/23 00:12:50] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3090 | Power Output: 484.3 MW
+[2025/09/23 00:13:00] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.0 TPH | Conveyor: ON
+[2025/09/23 00:13:00] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3061 | Power Output: 485.3 MW
+[2025/09/23 00:13:04] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.8 °C | Pressure: 177.0 bar
+[2025/09/23 00:13:12] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3051 | Power Output: 498.8 MW
+[2025/09/23 00:13:16] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2950 | Power Output: 455.4 MW
+[2025/09/23 00:13:20] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 542.2 °C | Pressure: 166.2 bar
+[2025/09/23 00:13:28] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 546.6 °C | Pressure: 163.8 bar
+[2025/09/23 00:13:36] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 101.9 TPH | Conveyor: OFF
+[2025/09/23 00:13:36] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3072 | Power Output: 466.4 MW
+[2025/09/23 00:13:40] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 452.2 °C | Pressure: 177.1 bar
+[2025/09/23 00:13:42] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 100.9 TPH | Conveyor: OFF
+[2025/09/23 00:13:48] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2926 | Power Output: 463.5 MW
+[2025/09/23 00:13:50] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 90.6 TPH | Conveyor: OFF
+[2025/09/23 00:13:52] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.7 °C | Pressure: 166.2 bar
+[2025/09/23 00:13:52] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3065 | Power Output: 479.8 MW
+[2025/09/23 00:13:56] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 546.0 °C | Pressure: 140.8 bar
+[2025/09/23 00:13:58] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 118.2 TPH | Conveyor: OFF
+[2025/09/23 00:13:58] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3005 | Power Output: 456.6 MW
+[2025/09/23 00:14:02] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 508.9 °C | Pressure: 176.2 bar
+[2025/09/23 00:14:04] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 118.3 TPH | Conveyor: OFF
+[2025/09/23 00:14:04] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2978 | Power Output: 458.8 MW
+[2025/09/23 00:14:10] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2923 | Power Output: 470.9 MW
+[2025/09/23 00:14:14] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.4 TPH | Conveyor: ON
+[2025/09/23 00:14:14] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2917 | Power Output: 464.7 MW
+[2025/09/23 00:14:24] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 113.0 TPH | Conveyor: OFF
+[2025/09/23 00:14:26] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2920 | Power Output: 497.1 MW
+[2025/09/23 00:14:32] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.3 °C | Pressure: 172.5 bar
+[2025/09/23 00:14:34] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.5 TPH | Conveyor: ON
+[2025/09/23 00:14:36] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2995 | Power Output: 452.9 MW
+[2025/10/26 15:06:51] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3072 | Power Output: 482.2 MW
+[2025/10/26 15:06:55] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2972 | Power Output: 452.6 MW
+[2025/10/26 15:06:57] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 106.1 TPH | Conveyor: OFF
+[2025/10/26 15:06:59] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 490.1 °C | Pressure: 179.2 bar
+[2025/10/26 15:07:03] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2914 | Power Output: 475.0 MW
+[2025/10/26 15:07:05] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 544.9 °C | Pressure: 146.5 bar
+[2025/10/26 15:07:09] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2947 | Power Output: 465.9 MW
+[2025/10/26 15:07:15] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3093 | Power Output: 479.3 MW
+[2025/10/26 15:07:25] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3098 | Power Output: 454.8 MW
+[2025/10/26 15:07:29] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 523.8 °C | Pressure: 178.4 bar
+[2025/10/26 15:07:31] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2923 | Power Output: 498.4 MW
+[2025/10/26 15:07:33] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 471.3 °C | Pressure: 178.8 bar
+[2025/10/26 15:07:45] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 530.3 °C | Pressure: 177.3 bar
+[2025/10/26 15:07:47] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2903 | Power Output: 497.3 MW
+[2025/10/26 15:07:53] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.4 TPH | Conveyor: OFF
+[2025/10/26 15:07:53] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 452.5 °C | Pressure: 178.3 bar
+[2025/10/26 15:07:53] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3083 | Power Output: 494.5 MW
+[2025/10/26 15:07:57] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2905 | Power Output: 456.1 MW
+[2025/10/26 15:08:03] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3040 | Power Output: 452.7 MW
+[2025/10/26 15:08:05] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 546.3 °C | Pressure: 155.1 bar
+[2025/10/26 15:08:11] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3062 | Power Output: 465.8 MW
+[2025/10/26 15:08:13] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 548.9 °C | Pressure: 150.7 bar
+[2025/10/26 15:08:15] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2973 | Power Output: 455.4 MW
+[2025/10/26 15:08:19] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2910 | Power Output: 466.3 MW
+[2025/10/26 15:08:23] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.9 TPH | Conveyor: ON
+[2025/10/26 15:08:25] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.9 °C | Pressure: 166.3 bar
+[2025/10/26 15:08:25] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3084 | Power Output: 456.4 MW
+[2025/10/26 15:08:27] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.0 TPH | Conveyor: ON
+[2025/10/26 15:08:31] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2902 | Power Output: 450.6 MW
+[2025/10/26 15:08:33] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 498.6 °C | Pressure: 178.5 bar
+[2025/11/14 19:01:13] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3089 | Power Output: 474.4 MW
+[2025/11/14 19:01:15] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 490.7 °C | Pressure: 177.4 bar
+[2025/11/14 19:01:17] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.1 TPH | Conveyor: OFF
+[2025/11/14 19:01:17] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3087 | Power Output: 469.0 MW
+[2025/11/14 19:01:21] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2949 | Power Output: 481.6 MW
+[2025/11/14 19:01:23] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 118.1 TPH | Conveyor: OFF
+[2025/11/14 19:01:27] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 109.8 TPH | Conveyor: OFF
+[2025/11/14 19:01:45] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 100.7 TPH | Conveyor: OFF
+[2025/11/14 19:01:45] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 468.8 °C | Pressure: 178.4 bar
+[2025/11/14 19:01:47] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3080 | Power Output: 487.7 MW
+[2025/11/14 19:01:49] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.2 TPH | Conveyor: ON
+[2025/11/14 19:01:51] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2913 | Power Output: 477.0 MW
+[2025/11/14 19:01:53] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 118.7 TPH | Conveyor: OFF
+[2025/11/14 19:01:57] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.1 TPH | Conveyor: ON
+[2025/11/14 19:02:00] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3093 | Power Output: 481.8 MW
+[2025/11/14 19:02:01] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 516.3 °C | Pressure: 176.6 bar
+[2025/11/14 19:02:06] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3095 | Power Output: 455.2 MW
+[2025/11/14 19:02:09] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 88.0 TPH | Conveyor: OFF
+[2025/11/14 19:02:09] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 548.6 °C | Pressure: 154.6 bar
+[2025/11/14 19:02:12] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2994 | Power Output: 454.3 MW
+[2025/11/14 19:02:19] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.3 TPH | Conveyor: ON
+[2025/11/14 19:02:20] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 526.3 °C | Pressure: 179.5 bar
+[2025/11/14 19:02:24] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3052 | Power Output: 450.3 MW
+[2025/11/14 19:02:28] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2935 | Power Output: 451.9 MW
+[2025/11/14 19:02:32] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2964 | Power Output: 459.4 MW
+[2025/11/14 19:02:36] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2903 | Power Output: 462.8 MW
+[2025/11/14 19:02:40] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3097 | Power Output: 482.6 MW
+[2025/11/14 19:02:48] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 92.3 TPH | Conveyor: OFF
+[2025/11/14 19:02:48] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2905 | Power Output: 487.8 MW
+[2025/11/14 19:02:52] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2961 | Power Output: 459.0 MW
+[2025/11/14 19:02:56] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2946 | Power Output: 467.5 MW
+[2025/11/14 19:03:04] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.9 TPH | Conveyor: ON
+[2025/11/14 19:03:04] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 494.2 °C | Pressure: 176.1 bar
+[2025/11/14 19:03:08] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3096 | Power Output: 456.0 MW
+[2025/11/14 19:03:12] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.3 TPH | Conveyor: ON
+[2025/11/14 19:03:14] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2948 | Power Output: 475.3 MW
+[2025/11/14 19:03:16] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.9 TPH | Conveyor: ON
+[2025/11/14 19:03:16] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.1 °C | Pressure: 151.9 bar
+[2025/11/14 19:03:18] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2983 | Power Output: 453.1 MW
+[2025/11/14 19:03:24] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2905 | Power Output: 491.2 MW
+[2025/11/14 19:03:26] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.5 TPH | Conveyor: ON
+[2025/11/14 19:03:26] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.9 °C | Pressure: 147.6 bar
+[2025/11/14 19:03:34] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2929 | Power Output: 483.8 MW
+[2025/11/14 19:03:40] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.0 °C | Pressure: 152.7 bar
+[2025/11/14 19:03:44] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 476.0 °C | Pressure: 176.8 bar
+[2025/11/14 19:03:46] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.5 TPH | Conveyor: ON
+[2025/11/14 19:03:48] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 458.2 °C | Pressure: 179.4 bar
+[2025/11/14 19:03:52] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2901 | Power Output: 476.6 MW
+[2025/11/14 19:03:54] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.6 TPH | Conveyor: ON
+[2025/11/14 19:03:58] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2952 | Power Output: 454.9 MW
+[2025/11/14 19:04:00] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 512.2 °C | Pressure: 176.3 bar
+[2025/11/14 19:04:08] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 110.4 TPH | Conveyor: OFF
+[2025/11/14 19:04:08] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3078 | Power Output: 476.2 MW
+[2025/11/14 19:04:14] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.0 TPH | Conveyor: OFF
+[2025/11/14 19:04:14] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.1 °C | Pressure: 155.6 bar
+[2025/11/14 19:04:14] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3075 | Power Output: 495.5 MW
+[2025/11/14 19:04:18] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 452.0 °C | Pressure: 177.8 bar
+[2025/11/14 19:04:18] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2918 | Power Output: 472.9 MW
+[2025/11/14 19:04:22] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.6 TPH | Conveyor: ON
+[2025/11/14 19:04:24] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3083 | Power Output: 491.1 MW
+[2025/11/14 19:04:26] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.1 °C | Pressure: 163.5 bar
+[2025/11/14 19:04:28] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3085 | Power Output: 461.5 MW
+[2025/11/14 19:04:30] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.8 TPH | Conveyor: ON
+[2025/11/14 19:04:30] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.1 °C | Pressure: 157.7 bar
+[2025/11/14 19:04:34] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2907 | Power Output: 492.0 MW
+[2025/11/14 19:04:36] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 486.2 °C | Pressure: 179.9 bar
+[2025/11/14 19:04:38] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2999 | Power Output: 455.5 MW
+[2025/11/14 19:04:42] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 514.2 °C | Pressure: 177.9 bar
+[2025/11/14 19:04:46] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2910 | Power Output: 452.2 MW
+[2025/11/14 19:04:48] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 108.0 TPH | Conveyor: OFF
+[2025/11/14 19:04:54] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.5 TPH | Conveyor: ON
+[2025/11/14 19:04:54] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 480.1 °C | Pressure: 177.5 bar
+[2025/11/14 19:04:58] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.2 °C | Pressure: 159.4 bar
+[2025/11/14 19:04:58] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3094 | Power Output: 478.5 MW
+[2025/11/14 19:05:02] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3082 | Power Output: 485.2 MW
+[2025/11/14 19:05:12] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.0 TPH | Conveyor: ON
+[2025/11/14 19:05:16] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3083 | Power Output: 453.8 MW
+[2025/11/14 19:05:18] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.1 TPH | Conveyor: ON
+[2025/11/14 19:05:18] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.6 °C | Pressure: 159.5 bar
+[2025/11/14 19:05:22] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 107.2 TPH | Conveyor: OFF
+[2025/11/14 19:05:22] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3079 | Power Output: 473.9 MW
+[2025/11/14 19:05:24] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.4 °C | Pressure: 164.5 bar
+[2025/11/14 19:05:26] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3087 | Power Output: 455.0 MW
+[2025/11/14 19:05:28] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.9 TPH | Conveyor: ON
+[2025/11/14 19:05:42] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.2 TPH | Conveyor: ON
+[2025/11/14 19:05:43] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3040 | Power Output: 453.5 MW
+[2025/11/14 19:05:48] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.8 TPH | Conveyor: ON
+[2025/11/14 19:05:49] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3074 | Power Output: 458.4 MW
+[2025/11/14 19:05:54] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.9 TPH | Conveyor: ON
+[2025/11/14 19:05:54] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 472.6 °C | Pressure: 178.6 bar
+[2025/11/14 19:06:05] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2928 | Power Output: 469.0 MW
+[2025/11/14 19:06:14] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 97.4 TPH | Conveyor: OFF
+[2025/11/14 19:06:14] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 505.1 °C | Pressure: 178.2 bar
+[2025/11/14 19:06:21] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3062 | Power Output: 484.3 MW
+[2025/11/14 19:06:29] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 90.5 TPH | Conveyor: OFF
+[2025/11/14 19:06:29] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3068 | Power Output: 457.1 MW
+[2025/11/14 19:06:35] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 114.6 TPH | Conveyor: OFF
+[2025/11/14 19:06:37] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3087 | Power Output: 477.8 MW
+[2025/11/14 19:06:41] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 507.2 °C | Pressure: 179.2 bar
+[2025/11/14 19:06:41] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2916 | Power Output: 453.2 MW
+[2025/11/14 19:06:49] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3082 | Power Output: 456.7 MW
+[2025/11/14 19:06:51] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 100.4 TPH | Conveyor: OFF
+[2025/11/14 19:06:53] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 515.5 °C | Pressure: 177.7 bar
+[2025/11/14 19:06:55] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3082 | Power Output: 478.4 MW
+[2025/11/14 19:07:01] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2918 | Power Output: 470.3 MW
+[2025/11/14 19:07:05] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 498.0 °C | Pressure: 178.6 bar
+[2025/11/14 19:07:09] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.5 TPH | Conveyor: ON
+[2025/11/14 19:07:11] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.7 °C | Pressure: 151.5 bar
+[2025/11/14 19:07:15] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.8 TPH | Conveyor: ON
+[2025/11/14 19:07:19] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3080 | Power Output: 466.7 MW
+[2025/11/14 19:07:21] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 86.8 TPH | Conveyor: OFF
+[2025/11/14 19:07:27] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.0 TPH | Conveyor: ON
+[2025/11/14 19:07:27] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3050 | Power Output: 453.7 MW
+[2025/11/14 19:07:31] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2936 | Power Output: 489.1 MW
+[2025/11/14 19:07:37] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2926 | Power Output: 477.2 MW
+[2025/11/14 19:07:45] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.3 °C | Pressure: 175.7 bar
+[2025/11/14 19:07:45] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3070 | Power Output: 455.7 MW
+[2025/11/14 19:07:53] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3079 | Power Output: 473.2 MW
+[2025/11/14 19:07:59] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 504.0 °C | Pressure: 176.2 bar
+[2025/11/14 19:08:01] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.1 TPH | Conveyor: ON
+[2025/11/14 19:08:05] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2909 | Power Output: 486.2 MW
+[2025/11/14 19:08:07] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.0 TPH | Conveyor: ON
+[2025/11/14 19:08:11] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 475.7 °C | Pressure: 179.1 bar
+[2025/11/14 19:08:13] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 114.3 TPH | Conveyor: OFF
+[2025/11/14 19:08:15] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2914 | Power Output: 463.9 MW
+[2025/11/14 19:08:17] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.0 TPH | Conveyor: ON
+[2025/11/14 19:08:23] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 104.8 TPH | Conveyor: OFF
+[2025/11/14 19:08:23] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3030 | Power Output: 458.7 MW
+[2025/11/14 19:08:25] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 482.7 °C | Pressure: 178.2 bar
+[2025/11/14 19:08:31] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.8 °C | Pressure: 151.9 bar
+[2025/11/14 19:08:31] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 97.2 TPH | Conveyor: OFF
+[2025/11/14 19:08:33] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3084 | Power Output: 487.1 MW
+[2025/11/14 19:08:37] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3071 | Power Output: 494.5 MW
+[2025/11/14 19:08:39] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 95.1 TPH | Conveyor: OFF
+[2025/11/14 19:08:55] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 546.5 °C | Pressure: 146.0 bar
+[2025/11/14 19:08:59] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 117.5 TPH | Conveyor: OFF
+[2025/11/14 19:09:01] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.1 °C | Pressure: 174.0 bar
+[2025/11/14 19:09:03] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.2 TPH | Conveyor: ON
+[2025/11/14 19:09:05] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2992 | Power Output: 459.6 MW
+[2025/11/14 19:09:11] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.8 TPH | Conveyor: ON
+[2025/11/14 19:09:12] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2929 | Power Output: 463.7 MW
+[2025/11/14 19:09:16] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3096 | Power Output: 456.2 MW
+[2025/11/14 19:09:17] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 110.1 TPH | Conveyor: OFF
+[2025/11/14 19:09:19] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.4 °C | Pressure: 177.6 bar
+[2025/11/14 19:09:24] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2900 | Power Output: 498.8 MW
+[2025/11/14 19:09:25] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 96.3 TPH | Conveyor: OFF
+[2025/11/14 19:09:27] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 473.9 °C | Pressure: 177.9 bar
+[2025/11/14 19:09:31] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.1 TPH | Conveyor: OFF
+[2025/11/14 19:09:38] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2905 | Power Output: 463.4 MW
+[2025/11/14 19:09:41] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.8 TPH | Conveyor: ON
+[2025/11/14 19:09:54] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2980 | Power Output: 459.8 MW
+[2025/11/14 19:09:55] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.9 TPH | Conveyor: ON
+[2025/11/14 19:09:57] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 535.5 °C | Pressure: 178.8 bar
+[2025/11/14 19:09:59] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.7 TPH | Conveyor: ON
+[2025/11/14 19:10:03] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 537.3 °C | Pressure: 179.2 bar
+[2025/11/14 19:10:05] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.4 TPH | Conveyor: ON
+[2025/11/14 19:10:08] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2912 | Power Output: 489.7 MW
+[2025/11/14 19:10:11] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.4 TPH | Conveyor: ON
+[2025/11/14 19:10:13] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.9 °C | Pressure: 160.6 bar
+[2025/11/14 19:10:14] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2916 | Power Output: 456.4 MW
+[2025/11/14 19:10:22] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2938 | Power Output: 452.5 MW
+[2025/11/14 19:10:26] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 97.6 TPH | Conveyor: OFF
+[2025/11/14 19:10:26] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2939 | Power Output: 474.8 MW
+[2025/11/14 19:10:34] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 118.4 TPH | Conveyor: OFF
+[2025/11/14 19:10:34] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3062 | Power Output: 471.5 MW
+[2025/11/14 19:10:38] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2959 | Power Output: 452.3 MW
+[2025/11/14 19:10:46] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.9 TPH | Conveyor: ON
+[2025/11/14 19:10:50] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 110.5 TPH | Conveyor: OFF
+[2025/11/14 19:10:50] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 474.7 °C | Pressure: 178.1 bar
+[2025/11/14 19:10:52] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3094 | Power Output: 476.7 MW
+[2025/11/14 19:11:00] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 106.7 TPH | Conveyor: OFF
+[2025/11/14 19:11:02] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3070 | Power Output: 470.7 MW
+[2025/11/14 19:11:04] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.2 °C | Pressure: 155.3 bar
+[2025/11/14 19:11:06] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2937 | Power Output: 469.8 MW
+[2025/11/14 19:11:08] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 515.4 °C | Pressure: 179.2 bar
+[2025/11/14 19:11:10] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.0 TPH | Conveyor: ON
+[2025/11/14 19:11:12] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.1 °C | Pressure: 149.1 bar
+[2025/11/14 19:11:14] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3099 | Power Output: 496.7 MW
+[2025/11/14 19:11:16] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.0 TPH | Conveyor: ON
+[2025/11/14 19:11:24] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3056 | Power Output: 478.4 MW
+[2025/11/14 19:11:34] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.0 TPH | Conveyor: ON
+[2025/11/14 19:11:34] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3074 | Power Output: 454.0 MW
+[2025/11/14 19:11:44] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 542.0 °C | Pressure: 171.1 bar
+[2025/11/14 19:11:44] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 103.6 TPH | Conveyor: OFF
+[2025/11/14 19:11:44] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2978 | Power Output: 453.3 MW
+[2025/11/14 19:11:48] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.7 °C | Pressure: 162.9 bar
+[2025/11/14 19:11:48] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3086 | Power Output: 494.2 MW
+[2025/11/14 19:11:54] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3064 | Power Output: 467.1 MW
+[2025/11/14 19:12:00] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 546.5 °C | Pressure: 140.3 bar
+[2025/11/14 19:12:02] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3087 | Power Output: 489.5 MW
+[2025/11/14 19:12:08] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 496.4 °C | Pressure: 178.4 bar
+[2025/11/14 19:12:12] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 92.4 TPH | Conveyor: OFF
+[2025/11/14 19:12:20] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 544.7 °C | Pressure: 165.0 bar
+[2025/11/14 19:12:20] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.2 TPH | Conveyor: ON
+[2025/11/14 19:12:20] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3003 | Power Output: 454.9 MW
+[2025/11/14 19:12:24] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2946 | Power Output: 475.9 MW
+[2025/11/14 19:12:30] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3077 | Power Output: 468.7 MW
+[2025/11/14 19:12:32] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.2 °C | Pressure: 157.8 bar
+[2025/11/14 19:12:36] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3006 | Power Output: 456.6 MW
+[2025/11/14 19:12:42] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.1 °C | Pressure: 167.5 bar
+[2025/11/14 19:12:42] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.7 TPH | Conveyor: ON
+[2025/11/14 19:12:48] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 102.9 TPH | Conveyor: OFF
+[2025/11/14 19:12:50] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3002 | Power Output: 458.3 MW
+[2025/11/14 19:12:54] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 487.0 °C | Pressure: 177.2 bar
+[2025/11/14 19:12:56] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3073 | Power Output: 479.9 MW
+[2025/11/14 19:12:58] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 522.1 °C | Pressure: 178.2 bar
+[2025/11/14 19:13:00] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3064 | Power Output: 453.1 MW
+[2025/11/14 19:13:02] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 526.0 °C | Pressure: 179.1 bar
+[2025/11/14 19:13:04] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2928 | Power Output: 469.8 MW
+[2025/11/14 19:13:06] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.0 °C | Pressure: 170.6 bar
+[2025/11/14 19:13:06] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.8 TPH | Conveyor: ON
+[2025/11/14 19:13:10] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 507.3 °C | Pressure: 175.1 bar
+[2025/11/14 19:13:14] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 108.0 TPH | Conveyor: OFF
+[2025/11/14 19:13:14] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2937 | Power Output: 474.5 MW
+[2025/11/14 19:13:18] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2917 | Power Output: 463.5 MW
+[2025/11/14 19:13:24] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 97.4 TPH | Conveyor: OFF
+[2025/11/14 19:13:28] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 110.6 TPH | Conveyor: OFF
+[2025/11/14 19:13:36] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 503.4 °C | Pressure: 179.9 bar
+[2025/11/14 19:13:42] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 111.5 TPH | Conveyor: OFF
+[2025/11/14 19:13:44] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2935 | Power Output: 455.8 MW
+[2025/11/14 19:13:52] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.5 TPH | Conveyor: ON
+[2025/11/14 19:13:54] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 466.9 °C | Pressure: 179.9 bar
+[2025/11/14 19:13:54] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2931 | Power Output: 473.8 MW
+[2025/11/14 19:13:56] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.1 TPH | Conveyor: ON
+[2025/11/14 19:13:58] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 544.2 °C | Pressure: 166.4 bar
+[2025/11/14 19:14:02] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3084 | Power Output: 493.2 MW
+[2025/11/14 19:14:04] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.0 TPH | Conveyor: ON
+[2025/11/14 19:14:06] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 464.2 °C | Pressure: 177.4 bar
+[2025/11/14 19:14:07] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2970 | Power Output: 458.3 MW
+[2025/11/14 19:14:12] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 105.0 TPH | Conveyor: OFF
+[2025/11/14 19:14:13] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2965 | Power Output: 457.1 MW
+[2025/11/14 19:14:16] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 539.1 °C | Pressure: 176.2 bar
+[2025/11/14 19:14:16] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.3 TPH | Conveyor: ON
+[2025/11/14 19:14:23] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3083 | Power Output: 496.8 MW
+[2025/11/14 19:14:26] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 542.7 °C | Pressure: 164.7 bar
+[2025/11/14 19:14:27] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2955 | Power Output: 455.4 MW
+[2025/11/14 19:14:30] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 96.0 TPH | Conveyor: OFF
+[2025/11/14 19:14:31] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3015 | Power Output: 450.8 MW
+[2025/11/14 19:14:38] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.2 TPH | Conveyor: ON
+[2025/11/14 19:14:39] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2915 | Power Output: 462.4 MW
+[2025/11/14 19:14:45] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3085 | Power Output: 495.9 MW
+[2025/11/14 19:14:48] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 544.8 °C | Pressure: 168.6 bar
+[2025/11/14 19:14:48] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.6 TPH | Conveyor: ON
+[2025/11/14 19:14:57] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2912 | Power Output: 454.7 MW
+[2025/11/14 19:15:03] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2913 | Power Output: 454.6 MW
+[2025/11/14 19:15:07] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.5 TPH | Conveyor: ON
+[2025/11/14 19:15:13] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.6 °C | Pressure: 141.5 bar
+[2025/11/14 19:15:15] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 104.8 TPH | Conveyor: OFF
+[2025/11/14 19:15:15] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2995 | Power Output: 453.7 MW
+[2025/11/14 19:15:19] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 98.2 TPH | Conveyor: OFF
+[2025/11/14 19:15:21] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2907 | Power Output: 453.8 MW
+[2025/11/14 19:15:29] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3034 | Power Output: 459.6 MW
+[2025/11/14 19:15:33] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 97.7 TPH | Conveyor: OFF
+[2025/11/14 19:15:35] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 544.9 °C | Pressure: 178.8 bar
+[2025/11/14 19:15:35] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2930 | Power Output: 497.8 MW
+[2025/11/14 19:15:41] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.3 °C | Pressure: 146.9 bar
+[2025/11/14 19:15:43] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3086 | Power Output: 460.1 MW
+[2025/11/14 19:15:47] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2981 | Power Output: 455.5 MW
+[2025/11/14 19:15:51] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3053 | Power Output: 479.6 MW
+[2025/11/14 19:15:59] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.8 TPH | Conveyor: OFF
+[2025/11/14 19:15:59] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3081 | Power Output: 493.1 MW
+[2025/11/14 19:16:03] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.1 °C | Pressure: 170.9 bar
+[2025/11/14 19:16:03] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 103.2 TPH | Conveyor: OFF
+[2025/11/14 19:16:09] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2941 | Power Output: 454.5 MW
+[2025/11/14 19:16:15] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.5 °C | Pressure: 145.8 bar
+[2025/11/14 19:16:17] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3060 | Power Output: 493.5 MW
+[2025/11/14 19:16:23] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3065 | Power Output: 493.5 MW
+[2025/11/14 19:16:31] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3021 | Power Output: 457.1 MW
+[2025/11/14 19:16:43] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.9 °C | Pressure: 144.5 bar
+[2025/11/14 19:16:43] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3076 | Power Output: 453.1 MW
+[2025/11/14 19:16:45] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.4 TPH | Conveyor: ON
+[2025/11/14 19:16:47] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2919 | Power Output: 459.5 MW
+[2025/11/14 19:16:51] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 531.4 °C | Pressure: 179.2 bar
+[2025/11/14 19:16:55] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3026 | Power Output: 458.5 MW
+[2025/11/14 19:16:57] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 101.8 TPH | Conveyor: OFF
+[2025/11/14 19:16:57] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.9 °C | Pressure: 169.9 bar
+[2025/11/14 19:17:01] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 104.6 TPH | Conveyor: OFF
+[2025/11/14 19:17:01] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.8 °C | Pressure: 165.7 bar
+[2025/11/14 19:17:07] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.9 TPH | Conveyor: ON
+[2025/11/14 19:17:07] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3092 | Power Output: 453.5 MW
+[2025/11/14 19:17:13] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.9 TPH | Conveyor: ON
+[2025/11/14 19:17:13] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.2 °C | Pressure: 173.9 bar
+[2025/11/14 19:17:19] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.5 TPH | Conveyor: ON
+[2025/11/14 19:17:19] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2960 | Power Output: 454.1 MW
+[2025/11/14 19:17:21] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.0 °C | Pressure: 140.5 bar
+[2025/11/14 19:17:23] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3056 | Power Output: 485.8 MW
+[2025/11/14 19:17:27] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.0 TPH | Conveyor: ON
+[2025/11/14 19:17:27] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3071 | Power Output: 457.7 MW
+[2025/11/14 19:17:29] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 454.0 °C | Pressure: 179.9 bar
+[2025/11/14 19:17:35] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.7 TPH | Conveyor: ON
+[2025/11/14 19:17:35] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3078 | Power Output: 487.9 MW
+[2025/11/14 19:17:45] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 522.2 °C | Pressure: 177.5 bar
+[2025/11/14 19:17:46] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3088 | Power Output: 454.0 MW
+[2025/11/14 19:17:50] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2953 | Power Output: 452.9 MW
+[2025/11/14 19:17:56] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3000 | Power Output: 455.5 MW
+[2025/11/14 19:18:01] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.3 TPH | Conveyor: ON
+[2025/11/14 19:18:04] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3072 | Power Output: 469.8 MW
+[2025/11/14 19:18:05] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.7 TPH | Conveyor: ON
+[2025/11/14 19:18:07] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 506.3 °C | Pressure: 179.0 bar
+[2025/11/14 19:18:09] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.4 TPH | Conveyor: ON
+[2025/11/14 19:18:10] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2990 | Power Output: 452.3 MW
+[2025/11/14 19:18:14] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3096 | Power Output: 452.1 MW
+[2025/11/14 19:18:17] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 542.2 °C | Pressure: 151.2 bar
+[2025/11/14 19:18:21] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.5 °C | Pressure: 144.1 bar
+[2025/11/14 19:18:30] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3015 | Power Output: 451.7 MW
+[2025/11/14 19:18:33] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.7 TPH | Conveyor: ON
+[2025/11/14 19:18:35] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.2 °C | Pressure: 164.7 bar
+[2025/11/14 19:18:36] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3062 | Power Output: 490.7 MW
+[2025/11/14 19:18:37] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.8 TPH | Conveyor: ON
+[2025/11/14 19:18:40] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3079 | Power Output: 492.2 MW
+[2025/11/14 19:18:42] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 467.5 °C | Pressure: 179.1 bar
+[2025/11/14 19:18:50] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 88.2 TPH | Conveyor: OFF
+[2025/11/14 19:18:50] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.1 °C | Pressure: 171.0 bar
+[2025/11/14 19:18:54] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.9 TPH | Conveyor: ON
+[2025/11/14 19:18:54] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2931 | Power Output: 487.3 MW
+[2025/11/14 19:18:58] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2908 | Power Output: 494.4 MW
+[2025/11/14 19:19:00] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 463.7 °C | Pressure: 175.7 bar
+[2025/11/14 19:19:04] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.5 °C | Pressure: 167.4 bar
+[2025/11/14 19:19:16] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 548.7 °C | Pressure: 172.0 bar
+[2025/11/14 19:19:16] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3074 | Power Output: 478.5 MW
+[2025/11/14 19:19:20] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 548.0 °C | Pressure: 146.6 bar
+[2025/11/14 19:19:26] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.4 TPH | Conveyor: ON
+[2025/11/14 19:19:26] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2982 | Power Output: 458.3 MW
+[2025/11/14 19:19:28] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 539.3 °C | Pressure: 178.7 bar
+[2025/11/14 19:19:32] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2935 | Power Output: 493.6 MW
+[2025/11/14 19:19:36] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.4 TPH | Conveyor: OFF
+[2025/11/14 19:19:36] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 542.0 °C | Pressure: 171.8 bar
+[2025/11/14 19:19:38] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3060 | Power Output: 460.5 MW
+[2025/11/14 19:19:40] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.1 TPH | Conveyor: OFF
+[2025/11/14 19:19:42] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3078 | Power Output: 453.6 MW
+[2025/11/14 19:19:44] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 490.9 °C | Pressure: 177.0 bar
+[2025/11/14 19:19:46] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3066 | Power Output: 457.8 MW
+[2025/11/14 19:19:50] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2935 | Power Output: 460.1 MW
+[2025/11/14 19:19:54] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 94.1 TPH | Conveyor: OFF
+[2025/11/14 19:19:58] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.9 °C | Pressure: 166.8 bar
+[2025/11/14 19:20:00] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2914 | Power Output: 479.2 MW
+[2025/11/14 19:20:04] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3059 | Power Output: 457.5 MW
+[2025/11/14 19:20:10] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 492.5 °C | Pressure: 177.4 bar
+[2025/11/14 19:20:18] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.2 TPH | Conveyor: ON
+[2025/11/14 19:20:18] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.7 °C | Pressure: 173.4 bar
+[2025/11/14 19:20:20] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2935 | Power Output: 493.3 MW
+[2025/11/14 19:20:24] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2929 | Power Output: 470.5 MW
+[2025/11/14 19:20:28] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2923 | Power Output: 468.6 MW
+[2025/11/14 19:20:30] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.8 TPH | Conveyor: ON
+[2025/11/14 19:20:38] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3062 | Power Output: 498.3 MW
+[2025/11/14 19:20:42] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 106.9 TPH | Conveyor: OFF
+[2025/11/14 19:20:44] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.6 °C | Pressure: 170.9 bar
+[2025/11/14 19:20:48] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3087 | Power Output: 458.2 MW
+[2025/11/14 19:20:50] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.2 TPH | Conveyor: ON
+[2025/11/14 19:20:54] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.6 TPH | Conveyor: ON
+[2025/11/14 19:20:58] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2913 | Power Output: 473.4 MW
+[2025/11/14 19:21:02] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2930 | Power Output: 494.0 MW
+[2025/11/14 19:21:04] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 118.0 TPH | Conveyor: OFF
+[2025/11/14 19:21:04] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 466.5 °C | Pressure: 175.6 bar
+[2025/11/14 19:21:10] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 480.8 °C | Pressure: 179.2 bar
+[2025/11/14 19:21:10] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2947 | Power Output: 496.1 MW
+[2025/11/14 19:21:12] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.2 TPH | Conveyor: ON
+[2025/11/14 19:21:14] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.9 °C | Pressure: 174.3 bar
+[2025/11/14 19:21:16] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3056 | Power Output: 474.0 MW
+[2025/11/14 19:21:18] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 522.5 °C | Pressure: 176.0 bar
+[2025/11/14 19:21:22] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.6 °C | Pressure: 145.8 bar
+[2025/11/14 19:21:22] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2917 | Power Output: 487.8 MW
+[2025/11/14 19:21:36] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 523.6 °C | Pressure: 177.5 bar
+[2025/11/14 19:21:41] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3083 | Power Output: 455.5 MW
+[2025/11/14 19:21:42] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.8 TPH | Conveyor: ON
+[2025/11/14 19:21:42] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 507.9 °C | Pressure: 178.3 bar
+[2025/11/14 19:21:49] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3081 | Power Output: 454.2 MW
+[2025/11/14 21:32:23] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.9 TPH | Conveyor: ON
+[2025/11/14 21:32:27] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3088 | Power Output: 482.1 MW
+[2025/11/14 21:32:29] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 97.8 TPH | Conveyor: OFF
+[2025/11/14 21:32:35] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2931 | Power Output: 492.6 MW
+[2025/11/14 21:32:39] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.1 °C | Pressure: 149.0 bar
+[2025/11/14 21:32:39] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.8 TPH | Conveyor: ON
+[2025/11/14 21:32:45] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3082 | Power Output: 478.9 MW
+[2025/11/14 21:32:45] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.9 TPH | Conveyor: ON
+[2025/11/14 21:32:47] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 500.6 °C | Pressure: 177.3 bar
+[2025/11/14 21:32:49] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2942 | Power Output: 487.8 MW
+[2025/11/14 21:32:51] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 98.1 TPH | Conveyor: OFF
+[2025/11/14 21:32:57] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.8 °C | Pressure: 148.7 bar
+[2025/11/14 21:32:57] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 108.1 TPH | Conveyor: OFF
+[2025/11/14 21:33:09] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 119.0 TPH | Conveyor: OFF
+[2025/11/14 21:33:13] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3076 | Power Output: 457.6 MW
+[2025/11/14 21:33:15] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.5 °C | Pressure: 165.9 bar
+[2025/11/14 21:33:15] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.2 TPH | Conveyor: ON
+[2025/11/14 21:33:19] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3096 | Power Output: 452.2 MW
+[2025/11/14 21:33:25] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.4 TPH | Conveyor: ON
+[2025/11/14 21:33:27] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3048 | Power Output: 458.7 MW
+[2025/11/14 21:33:33] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3090 | Power Output: 474.7 MW
+[2025/11/14 21:33:35] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 461.6 °C | Pressure: 178.7 bar
+[2025/11/14 21:33:41] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3042 | Power Output: 453.0 MW
+[2025/11/14 21:33:41] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 108.4 TPH | Conveyor: OFF
+[2025/11/14 21:33:55] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3042 | Power Output: 459.7 MW
+[2025/11/14 21:33:57] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 507.4 °C | Pressure: 175.5 bar
+[2025/11/14 21:33:59] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3006 | Power Output: 459.9 MW
+[2025/11/14 21:34:03] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 542.0 °C | Pressure: 165.0 bar
+[2025/11/14 21:34:07] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3078 | Power Output: 495.0 MW
+[2025/11/14 21:34:11] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2936 | Power Output: 459.4 MW
+[2025/11/14 21:34:11] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 90.5 TPH | Conveyor: OFF
+[2025/11/14 21:34:21] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2909 | Power Output: 456.9 MW
+[2025/11/14 21:34:21] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.2 TPH | Conveyor: ON
+[2025/11/14 21:34:25] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3041 | Power Output: 450.4 MW
+[2025/11/14 21:34:27] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.8 TPH | Conveyor: OFF
+[2025/11/14 21:34:29] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 548.7 °C | Pressure: 172.0 bar
+[2025/11/14 21:34:41] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2949 | Power Output: 497.9 MW
+[2025/11/14 21:34:45] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3087 | Power Output: 478.6 MW
+[2025/11/14 21:34:45] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.5 °C | Pressure: 176.2 bar
+[2025/11/14 21:34:47] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.5 TPH | Conveyor: ON
+[2025/11/14 21:34:51] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 500.3 °C | Pressure: 175.2 bar
+[2025/11/14 21:34:51] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.9 TPH | Conveyor: ON
+[2025/11/14 21:34:57] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2966 | Power Output: 452.6 MW
+[2025/11/14 21:34:59] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 489.9 °C | Pressure: 179.8 bar
+[2025/11/14 21:35:01] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 92.3 TPH | Conveyor: OFF
+[2025/11/14 21:35:03] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2940 | Power Output: 493.7 MW
+[2025/11/14 21:35:07] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.4 TPH | Conveyor: ON
+[2025/11/14 21:35:11] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2904 | Power Output: 450.7 MW
+[2025/11/14 21:35:13] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.6 °C | Pressure: 147.6 bar
+[2025/11/14 21:35:17] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3094 | Power Output: 473.7 MW
+[2025/11/14 21:35:21] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3054 | Power Output: 493.7 MW
+[2025/11/14 21:35:25] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2910 | Power Output: 456.3 MW
+[2025/11/14 21:35:29] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 530.2 °C | Pressure: 177.9 bar
+[2025/11/14 21:35:37] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2921 | Power Output: 454.7 MW
+[2025/11/14 21:35:37] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 86.8 TPH | Conveyor: OFF
+[2025/11/14 21:35:39] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 546.5 °C | Pressure: 157.3 bar
+[2025/11/14 21:35:43] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2968 | Power Output: 457.1 MW
+[2025/11/14 21:35:47] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.6 TPH | Conveyor: ON
+[2025/11/14 21:35:49] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3068 | Power Output: 483.4 MW
+[2025/11/14 21:35:51] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 467.6 °C | Pressure: 177.2 bar
+[2025/11/14 21:35:51] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.5 TPH | Conveyor: ON
+[2025/11/14 21:35:55] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.6 °C | Pressure: 171.9 bar
+[2025/11/14 21:36:01] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3056 | Power Output: 457.0 MW
+[2025/11/14 21:36:11] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2922 | Power Output: 473.5 MW
+[2025/11/14 21:36:11] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 487.3 °C | Pressure: 175.0 bar
+[2025/11/14 21:36:12] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.4 TPH | Conveyor: ON
+[2025/11/14 21:36:23] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.6 °C | Pressure: 175.8 bar
+[2025/11/14 21:36:24] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 101.3 TPH | Conveyor: OFF
+[2025/11/14 21:36:27] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2918 | Power Output: 463.5 MW
+[2025/11/14 21:36:28] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.3 TPH | Conveyor: ON
+[2025/11/14 21:36:34] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.6 TPH | Conveyor: ON
+[2025/11/14 21:36:39] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2917 | Power Output: 467.4 MW
+[2025/11/14 21:36:39] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 526.5 °C | Pressure: 176.0 bar
+[2025/11/14 21:36:44] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.6 TPH | Conveyor: ON
+[2025/11/14 21:36:45] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2949 | Power Output: 458.7 MW
+[2025/11/14 21:36:47] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.0 °C | Pressure: 160.2 bar
+[2025/11/14 21:36:51] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2907 | Power Output: 494.6 MW
+[2025/11/14 21:36:52] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.3 TPH | Conveyor: ON
+[2025/11/14 21:36:55] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2938 | Power Output: 469.7 MW
+[2025/11/14 21:36:58] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 525.8 °C | Pressure: 178.6 bar
+[2025/11/14 21:37:02] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2924 | Power Output: 461.9 MW
+[2025/11/14 21:37:06] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3053 | Power Output: 460.5 MW
+[2025/11/14 21:37:06] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 464.9 °C | Pressure: 179.9 bar
+[2025/11/14 21:37:06] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.2 TPH | Conveyor: ON
+[2025/11/14 21:37:14] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 546.5 °C | Pressure: 164.2 bar
+[2025/11/14 21:37:20] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 92.1 TPH | Conveyor: OFF
+[2025/11/14 21:37:22] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 538.7 °C | Pressure: 177.3 bar
+[2025/11/14 21:37:30] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3035 | Power Output: 456.8 MW
+[2025/11/14 21:37:30] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.6 °C | Pressure: 164.3 bar
+[2025/11/14 21:37:32] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.8 TPH | Conveyor: OFF
+[2025/11/14 21:37:34] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2907 | Power Output: 472.5 MW
+[2025/11/14 21:37:34] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.5 °C | Pressure: 171.3 bar
+[2025/11/14 21:37:38] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.2 TPH | Conveyor: ON
+[2025/11/14 21:37:40] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3082 | Power Output: 480.1 MW
+[2025/11/14 21:37:40] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 537.9 °C | Pressure: 177.6 bar
+[2025/11/14 21:37:46] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 542.0 °C | Pressure: 150.5 bar
+[2025/11/14 21:37:48] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3065 | Power Output: 494.5 MW
+[2025/11/14 21:37:48] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 99.1 TPH | Conveyor: OFF
+[2025/11/14 21:37:54] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2907 | Power Output: 454.1 MW
+[2025/11/14 21:37:56] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 461.9 °C | Pressure: 177.4 bar
+[2025/11/14 21:37:56] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.0 TPH | Conveyor: ON
+[2025/11/14 21:38:04] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2929 | Power Output: 487.1 MW
+[2025/11/14 21:38:04] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.2 TPH | Conveyor: ON
+[2025/11/14 21:38:06] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 523.8 °C | Pressure: 178.9 bar
+[2025/11/14 21:38:16] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 544.5 °C | Pressure: 166.9 bar
+[2025/11/14 21:38:20] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2944 | Power Output: 494.9 MW
+[2025/11/14 21:38:24] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3071 | Power Output: 458.6 MW
+[2025/11/14 21:38:24] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 457.1 °C | Pressure: 178.4 bar
+[2025/11/14 21:38:24] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.6 TPH | Conveyor: ON
+[2025/11/14 21:38:28] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 479.9 °C | Pressure: 179.5 bar
+[2025/11/14 21:38:32] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.6 TPH | Conveyor: ON
+[2025/11/14 21:38:38] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.2 °C | Pressure: 147.9 bar
+[2025/11/14 21:38:40] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2997 | Power Output: 452.0 MW
+[2025/11/14 21:38:42] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.6 °C | Pressure: 174.0 bar
+[2025/11/14 21:38:46] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3095 | Power Output: 471.2 MW
+[2025/11/14 21:38:46] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 93.8 TPH | Conveyor: OFF
+[2025/11/14 21:38:48] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.1 °C | Pressure: 166.8 bar
+[2025/11/14 21:38:52] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.2 °C | Pressure: 162.9 bar
+[2025/11/14 21:38:52] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.1 TPH | Conveyor: ON
+[2025/11/14 21:38:54] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3060 | Power Output: 482.9 MW
+[2025/11/14 21:38:58] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3062 | Power Output: 459.1 MW
+[2025/11/14 21:39:00] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 548.9 °C | Pressure: 169.3 bar
+[2025/11/14 21:39:04] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2914 | Power Output: 496.6 MW
+[2025/11/14 21:39:04] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.2 °C | Pressure: 152.6 bar
+[2025/11/14 21:39:06] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 113.1 TPH | Conveyor: OFF
+[2025/11/14 21:39:12] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3060 | Power Output: 471.9 MW
+[2025/11/14 21:39:12] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 546.5 °C | Pressure: 168.9 bar
+[2025/11/14 21:39:12] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.2 TPH | Conveyor: ON
+[2025/11/14 21:39:18] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 459.7 °C | Pressure: 179.4 bar
+[2025/11/14 21:39:28] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2912 | Power Output: 460.3 MW
+[2025/11/14 21:39:28] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 535.1 °C | Pressure: 179.7 bar
+[2025/11/14 21:39:28] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 117.2 TPH | Conveyor: OFF
+[2025/11/14 21:39:34] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3040 | Power Output: 451.5 MW
+[2025/11/14 21:39:34] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.1 °C | Pressure: 177.4 bar
+[2025/11/14 21:39:34] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.0 TPH | Conveyor: ON
+[2025/11/14 21:39:38] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 95.4 TPH | Conveyor: OFF
+[2025/11/14 21:39:42] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 85.0 TPH | Conveyor: ON
+[2025/11/14 21:39:44] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 544.4 °C | Pressure: 168.3 bar
+[2025/11/14 21:39:48] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2911 | Power Output: 454.5 MW
+[2025/11/14 21:39:48] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.0 TPH | Conveyor: ON
+[2025/11/14 21:39:52] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 491.1 °C | Pressure: 179.3 bar
+[2025/11/14 21:39:56] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3068 | Power Output: 465.8 MW
+[2025/11/14 21:40:02] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 477.2 °C | Pressure: 177.1 bar
+[2025/11/14 21:40:12] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3017 | Power Output: 451.5 MW
+[2025/11/14 21:40:16] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3059 | Power Output: 484.2 MW
+[2025/11/14 21:40:20] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 544.6 °C | Pressure: 142.4 bar
+[2025/11/14 21:40:22] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2950 | Power Output: 470.9 MW
+[2025/11/14 21:40:30] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3059 | Power Output: 495.4 MW
+[2025/11/14 21:40:30] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.4 °C | Pressure: 158.1 bar
+[2025/11/14 21:40:36] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3073 | Power Output: 474.6 MW
+[2025/11/14 21:40:36] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 530.4 °C | Pressure: 179.7 bar
+[2025/11/14 21:40:40] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3069 | Power Output: 491.7 MW
+[2025/11/14 21:40:42] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 515.7 °C | Pressure: 177.5 bar
+[2025/11/14 21:40:44] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3011 | Power Output: 454.4 MW
+[2025/11/14 21:40:44] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.0 TPH | Conveyor: ON
+[2025/11/14 21:40:48] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3076 | Power Output: 452.5 MW
+[2025/11/14 21:40:50] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 86.5 TPH | Conveyor: OFF
+[2025/11/14 21:40:55] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 87.0 TPH | Conveyor: OFF
+[2025/11/14 21:40:56] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2937 | Power Output: 492.9 MW
+[2025/11/14 21:41:01] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 88.2 TPH | Conveyor: OFF
+[2025/11/14 21:41:04] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 496.3 °C | Pressure: 179.4 bar
+[2025/11/14 21:41:06] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3060 | Power Output: 483.0 MW
+[2025/11/14 21:41:10] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3069 | Power Output: 462.3 MW
+[2025/11/14 21:41:14] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 537.6 °C | Pressure: 177.4 bar
+[2025/11/14 21:41:17] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 115.7 TPH | Conveyor: OFF
+[2025/11/14 21:41:21] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.8 TPH | Conveyor: ON
+[2025/11/14 21:41:26] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2911 | Power Output: 470.3 MW
+[2025/11/14 21:41:30] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3069 | Power Output: 499.2 MW
+[2025/11/14 21:41:38] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3095 | Power Output: 471.3 MW
+[2025/11/14 21:41:44] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3071 | Power Output: 472.9 MW
+[2025/11/14 21:41:49] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 108.0 TPH | Conveyor: OFF
+[2025/11/14 21:41:59] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2940 | Power Output: 487.0 MW
+[2025/11/14 21:42:01] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.7 TPH | Conveyor: ON
+[2025/11/14 21:42:11] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2997 | Power Output: 455.3 MW
+[2025/11/14 21:42:13] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 529.8 °C | Pressure: 177.9 bar
+[2025/11/14 21:42:17] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2926 | Power Output: 479.6 MW
+[2025/11/14 21:42:25] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3056 | Power Output: 472.3 MW
+[2025/11/14 21:42:29] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2903 | Power Output: 488.5 MW
+[2025/11/14 21:42:31] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.9 TPH | Conveyor: ON
+[2025/11/14 21:42:35] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 464.2 °C | Pressure: 175.6 bar
+[2025/11/14 21:42:37] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3068 | Power Output: 462.0 MW
+[2025/11/14 21:42:47] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2917 | Power Output: 494.1 MW
+[2025/11/14 21:42:49] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 529.5 °C | Pressure: 178.5 bar
+[2025/11/14 21:42:53] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 480.2 °C | Pressure: 177.0 bar
+[2025/11/14 21:42:59] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3059 | Power Output: 468.6 MW
+[2025/11/14 21:43:03] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 480.9 °C | Pressure: 177.0 bar
+[2025/11/14 21:43:07] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3032 | Power Output: 451.6 MW
+[2025/11/14 21:43:13] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2942 | Power Output: 493.2 MW
+[2025/11/14 21:43:13] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 532.7 °C | Pressure: 178.5 bar
+[2025/11/14 21:43:15] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.3 TPH | Conveyor: ON
+[2025/11/14 21:43:21] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.9 TPH | Conveyor: ON
+[2025/11/14 21:43:25] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 482.0 °C | Pressure: 179.7 bar
+[2025/11/14 21:43:27] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.5 TPH | Conveyor: ON
+[2025/11/14 21:43:29] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3098 | Power Output: 480.0 MW
+[2025/11/14 21:43:29] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 545.0 °C | Pressure: 152.8 bar
+[2025/11/14 21:43:33] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.0 TPH | Conveyor: ON
+[2025/11/14 21:43:35] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2908 | Power Output: 498.1 MW
+[2025/11/14 21:43:35] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 536.0 °C | Pressure: 179.0 bar
+[2025/11/14 21:43:39] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2937 | Power Output: 470.7 MW
+[2025/11/14 21:43:41] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.9 °C | Pressure: 160.3 bar
+[2025/11/14 21:43:45] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 95.8 TPH | Conveyor: OFF
+[2025/11/14 21:43:51] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2922 | Power Output: 476.7 MW
+[2025/11/14 21:43:51] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 546.6 °C | Pressure: 150.2 bar
+[2025/11/14 21:43:51] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.7 TPH | Conveyor: ON
+[2025/11/14 21:43:55] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2957 | Power Output: 454.1 MW
+[2025/11/14 21:43:55] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 530.7 °C | Pressure: 178.9 bar
+[2025/11/14 21:43:59] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 118.2 TPH | Conveyor: OFF
+[2025/11/14 21:44:03] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.9 °C | Pressure: 160.1 bar
+[2025/11/14 21:44:05] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3080 | Power Output: 462.0 MW
+[2025/11/14 21:44:05] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.7 TPH | Conveyor: ON
+[2025/11/14 21:44:09] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3004 | Power Output: 459.9 MW
+[2025/11/14 21:44:09] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.1 TPH | Conveyor: ON
+[2025/11/14 21:44:13] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2903 | Power Output: 457.9 MW
+[2025/11/14 21:44:13] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 476.3 °C | Pressure: 176.1 bar
+[2025/11/14 21:44:17] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3074 | Power Output: 462.3 MW
+[2025/11/14 21:44:17] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 541.6 °C | Pressure: 170.0 bar
+[2025/11/14 21:44:17] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.3 TPH | Conveyor: ON
+[2025/11/14 21:44:23] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3081 | Power Output: 451.5 MW
+[2025/11/14 21:44:33] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2936 | Power Output: 482.5 MW
+[2025/11/14 21:44:33] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.6 °C | Pressure: 161.1 bar
+[2025/11/14 21:44:37] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 476.9 °C | Pressure: 177.5 bar
+[2025/11/14 21:44:37] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.7 TPH | Conveyor: ON
+[2025/11/14 21:44:41] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3062 | Power Output: 452.1 MW
+[2025/11/14 21:44:43] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.2 TPH | Conveyor: ON
+[2025/11/14 21:44:47] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3081 | Power Output: 483.2 MW
+[2025/11/14 21:44:49] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 106.2 TPH | Conveyor: OFF
+[2025/11/14 21:44:51] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.9 °C | Pressure: 173.7 bar
+[2025/11/14 21:44:55] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2916 | Power Output: 491.9 MW
+[2025/11/14 21:44:55] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.7 TPH | Conveyor: OFF
+[2025/11/14 21:44:59] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2932 | Power Output: 474.2 MW
+[2025/11/14 21:45:01] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 535.8 °C | Pressure: 179.0 bar
+[2025/11/14 21:45:03] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 87.2 TPH | Conveyor: OFF
+[2025/11/14 21:45:05] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 477.9 °C | Pressure: 178.3 bar
+[2025/11/14 21:45:09] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3092 | Power Output: 464.0 MW
+[2025/11/14 21:45:13] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2936 | Power Output: 474.3 MW
+[2025/11/14 21:45:15] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 519.7 °C | Pressure: 177.1 bar
+[2025/11/14 21:45:19] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2914 | Power Output: 482.3 MW
+[2025/11/14 21:45:19] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 90.8 TPH | Conveyor: OFF
+[2025/11/14 21:45:23] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2986 | Power Output: 451.0 MW
+[2025/11/14 21:45:25] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 493.5 °C | Pressure: 179.7 bar
+[2025/11/14 21:45:25] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 90.0 TPH | Conveyor: OFF
+[2026/01/03 15:22:50] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2991 | Power Output: 450.5 MW
+[2026/01/03 15:23:00] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 514.1 °C | Pressure: 178.3 bar
+[2026/01/03 15:23:06] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2906 | Power Output: 452.3 MW
+[2026/01/03 15:23:08] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 506.0 °C | Pressure: 179.9 bar
+[2026/01/03 15:23:10] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2920 | Power Output: 483.8 MW
+[2026/01/03 15:23:14] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 460.1 °C | Pressure: 176.2 bar
+[2026/01/03 15:23:18] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2932 | Power Output: 469.1 MW
+[2026/01/03 15:23:22] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2937 | Power Output: 493.7 MW
+[2026/01/03 15:23:24] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 104.7 TPH | Conveyor: OFF
+[2026/01/03 15:23:32] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2936 | Power Output: 490.6 MW
+[2026/01/03 15:23:34] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 112.0 TPH | Conveyor: OFF
+[2026/01/03 15:23:36] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 510.7 °C | Pressure: 179.1 bar
+[2026/01/03 15:23:38] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2903 | Power Output: 479.0 MW
+[2026/01/03 15:23:42] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.9 °C | Pressure: 168.8 bar
+[2026/01/03 15:23:46] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3097 | Power Output: 463.8 MW
+[2026/01/03 15:23:50] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3096 | Power Output: 452.5 MW
+[2026/01/03 15:23:52] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 542.9 °C | Pressure: 164.7 bar
+[2026/01/03 15:23:54] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.6 TPH | Conveyor: OFF
+[2026/01/03 15:23:56] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2987 | Power Output: 456.3 MW
+[2026/01/03 15:24:10] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 540.5 °C | Pressure: 150.8 bar
+[2026/01/03 15:24:12] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.3 TPH | Conveyor: ON
+[2026/01/03 15:24:14] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2986 | Power Output: 459.5 MW
+[2026/01/03 15:24:16] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 116.7 TPH | Conveyor: OFF
+[2026/01/03 15:24:20] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 548.2 °C | Pressure: 145.7 bar
+[2026/01/03 15:24:22] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 91.0 TPH | Conveyor: OFF
+[2026/01/03 15:24:26] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 542.4 °C | Pressure: 152.3 bar
+[2026/01/03 15:24:28] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2930 | Power Output: 460.5 MW
+[2026/01/03 15:24:36] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 504.0 °C | Pressure: 175.6 bar
+[2026/01/03 15:24:36] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2948 | Power Output: 467.3 MW
+[2026/01/03 15:24:42] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2922 | Power Output: 495.2 MW
+[2026/01/03 15:24:46] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2922 | Power Output: 491.8 MW
+[2026/01/03 15:24:54] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.0 TPH | Conveyor: ON
+[2026/01/03 15:24:54] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2901 | Power Output: 450.0 MW
+[2026/01/03 15:25:00] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2907 | Power Output: 464.7 MW
+[2026/01/03 15:25:10] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2942 | Power Output: 479.4 MW
+[2026/01/03 15:25:12] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.1 TPH | Conveyor: ON
+[2026/01/03 15:25:16] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.4 TPH | Conveyor: ON
+[2026/01/03 15:25:20] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 549.4 °C | Pressure: 149.1 bar
+[2026/01/03 15:25:20] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.0 TPH | Conveyor: ON
+[2026/01/03 15:25:28] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 505.5 °C | Pressure: 179.4 bar
+[2026/01/03 15:25:28] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.3 TPH | Conveyor: ON
+[2026/01/03 15:25:32] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.6 TPH | Conveyor: ON
+[2026/01/03 15:25:32] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3088 | Power Output: 488.6 MW
+[2026/01/03 15:25:38] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 82.2 TPH | Conveyor: ON
+[2026/01/03 15:25:38] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3074 | Power Output: 454.5 MW
+[2026/01/03 15:25:45] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3039 | Power Output: 454.4 MW
+[2026/01/03 15:25:46] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.5 TPH | Conveyor: ON
+[2026/01/03 15:25:49] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2914 | Power Output: 485.6 MW
+[2026/01/03 15:25:53] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.8 TPH | Conveyor: OFF
+[2026/01/03 15:25:59] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.2 TPH | Conveyor: ON
+[2026/01/03 15:26:03] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 505.0 °C | Pressure: 177.1 bar
+[2026/01/03 15:26:05] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 118.6 TPH | Conveyor: OFF
+[2026/01/03 15:26:09] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.2 TPH | Conveyor: ON
+[2026/01/03 15:26:13] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2928 | Power Output: 466.7 MW
+[2026/01/03 15:26:19] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.1 TPH | Conveyor: ON
+[2026/01/03 15:26:21] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2942 | Power Output: 462.8 MW
+[2026/01/03 15:26:27] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3078 | Power Output: 462.9 MW
+[2026/01/03 15:26:29] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 547.2 °C | Pressure: 152.4 bar
+[2026/01/03 15:26:39] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 511.0 °C | Pressure: 178.8 bar
+[2026/01/03 15:26:39] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2940 | Power Output: 482.8 MW
+[2026/01/03 15:26:45] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 517.9 °C | Pressure: 175.3 bar
+[2026/01/03 15:26:45] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3089 | Power Output: 474.8 MW
+[2026/01/03 15:26:47] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 85.2 TPH | Conveyor: OFF
+[2026/01/03 15:26:49] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 454.7 °C | Pressure: 175.5 bar
+[2026/01/03 15:26:49] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2936 | Power Output: 497.6 MW
+[2026/01/03 15:26:55] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 83.1 TPH | Conveyor: ON
+[2026/01/03 15:26:59] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3084 | Power Output: 471.6 MW
+[2026/01/03 15:27:01] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.7 TPH | Conveyor: ON
+[2026/01/03 15:27:03] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 543.6 °C | Pressure: 141.3 bar
+[2026/01/03 15:27:07] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2939 | Power Output: 471.1 MW
+[2026/01/03 15:27:11] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2917 | Power Output: 463.0 MW
+[2026/01/03 15:27:17] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2966 | Power Output: 458.0 MW
+[2026/01/03 15:27:21] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 81.9 TPH | Conveyor: ON
+[2026/01/03 15:27:21] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2943 | Power Output: 465.7 MW
+[2026/01/03 15:27:27] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 80.3 TPH | Conveyor: ON
+[2026/01/03 15:27:31] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2920 | Power Output: 459.3 MW
+[2026/01/03 15:27:37] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 2933 | Power Output: 461.8 MW
+[2026/01/03 15:27:39] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 84.8 TPH | Conveyor: OFF
+[2026/01/03 15:27:41] ⚠ ALERT: Unit 'Boiler' reported a critical event: Boiler | Steam Temp: 544.1 °C | Pressure: 178.1 bar
+[2026/01/03 15:27:43] ⚠ ALERT: Unit 'Coal Handling Plant' reported a critical event: Coal Handling Plant | Coal Feed: 108.6 TPH | Conveyor: OFF
+[2026/01/03 15:27:43] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3063 | Power Output: 450.9 MW
+[2026/01/03 15:27:57] ⚠ ALERT: Unit 'Turbine & Generator' reported a critical event: Turbine & Generator | RPM: 3096 | Power Output: 467.2 MW
